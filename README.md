@@ -3,8 +3,8 @@
 App de vendas para comércio de bairro (mercearia, padaria, lanchonete…), feito com
 **React Native (Expo)** e **Firebase**, a partir da apostila *Bairro Vendas*.
 
-- Login, cadastro, recuperação de senha e perfil
-- Cadastro de produtos (preço, estoque, categoria)
+- Login, cadastro, e a recuperação de senha e perfil
+- Cadastro de produtos 
 - Venda com carrinho, forma de pagamento e baixa automática de estoque
 - Painel com faturamento, ticket médio e gráficos (barras, rosca e ranking)
 - Roda no Android, iOS (Expo Go) e navegador
