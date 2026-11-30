@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+web-build/
+npm-debug.*
+*.log
+.DS_Store
+
+# segredos
+.env
+.env.local
+*.pem
+serviceAccount*.json
